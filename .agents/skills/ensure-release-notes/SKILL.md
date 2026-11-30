@@ -1,11 +1,13 @@
 ---
 name: ensure-release-notes
-description: Set up or verify automatic release notes generated from Conventional Commits, with release-drafter, or with release-please for repos in the rancher or rancher-sandbox GitHub organizations. Use when asked to add release notes, a changelog, release automation, release-drafter or release-please, or to check that releases get notes without manual work.
+description: Set up or verify automatic release notes generated from Conventional Commits with release-drafter, or with release-please. Use when asked to add release notes, a changelog, release-drafter or release-please automation.
+metadata:
+  hammock-level: recommended
 ---
 
 # Release notes
 
-Invariant: the repo uses exactly one release notes tool, chosen by owner. A repo owned by the `rancher` or `rancher-sandbox` GitHub organization uses release-please. Every other repo uses release-drafter. The tool's files match the references, and every `uses:` is pinned to a full commit SHA with a version comment.
+Invariant: the repo uses exactly one release notes tool, chosen by owner. A repo owned by the `rancher`, `rancherlabs` or `rancher-sandbox` GitHub organization uses release-please. Every other repo uses release-drafter. The tool's files match the references, and every `uses:` is pinned to a full commit SHA with a version comment.
 
 Goal: the maintainer writes no release notes. Pull requests with Conventional Commits titles are grouped into Breaking changes, Features, Bug Fixes and Maintenance, and the next version is derived from them. This needs `ensure-commitlint`, which makes every pull request title conventional.
 
@@ -13,7 +15,7 @@ Idempotence: applying this skill twice produces no further changes.
 
 ## Choose the tool
 
-Read the owner from the `origin` remote URL. When the repo is a fork, use the upstream owner from `gh repo view --json owner,parent`. Compare case-insensitively. When neither works, ask the user.
+Read the owner from the `origin` remote URL. When the repo is a fork, use the upstream owner from `gh repo view --json owner,parent`. Compare case-insensitively. When neither works, ask the user. The org choice bundles the three Rancher GitHub organizations: `rancher`, `rancherlabs` and `rancher-sandbox`.
 
 | Tool | Files | Release notes end up in |
 | --- | --- | --- |
@@ -64,7 +66,7 @@ Report as:
 ```
 🟢 ensure-release-notes   release-drafter, files match, pins current
 🔴 ensure-release-notes   release-drafter present, release-please missing
-    - owner rancher: repos in rancher and rancher-sandbox use release-please
+    - owner rancher: repos in rancher, rancherlabs and rancher-sandbox use release-please
 🟡 ensure-release-notes   release-please OK, but release.yml runs on tags
     - release.yml will not run for releases created with GITHUB_TOKEN
 ```
