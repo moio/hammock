@@ -63,6 +63,8 @@ When the user asks to verify instead of fix:
 5. Make sure the Renovate configuration extends `customManagers:githubActionsVersions` and sets `semanticCommits` to `"enabled"` (read the effective value, config plus extended presets). The rest of the Renovate setup is `ensure-renovate`'s Check, not this one.
 6. Make sure `AGENTS.md` tells a coding agent to use the Conventional Commits format.
 7. If commitlint and its configuration package are installed, run `npx commitlint --from <base> --to HEAD --verbose` against the current branch and report its findings. If they are not installed, say so.
+5. Make sure `AGENTS.md` tells a coding agent to use the Conventional Commits format.
+6. If commitlint and its configuration package are installed, run `npx commitlint --from <base> --to HEAD --verbose` against the current branch and report its findings. If they are not installed, say so.
 
 Report as:
 
