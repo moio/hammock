@@ -8,7 +8,6 @@ metadata:
 # commitlint
 
 Invariant: the repo has a `commitlint.config.js` file that matches `references/commitlint.config.js`. Every change from that base carries a `// custom: <reason>` comment. A CI job checks each commit of a pull request, and the pull request title, against this configuration. `AGENTS.md` tells a coding agent to write commits in the Conventional Commits format.
-Invariant: the repo has a `commitlint.config.js` file that matches `references/commitlint.config.js`. Every change from that base carries a `// custom: <reason>` comment. A CI job checks each commit of a pull request, and the pull request title, against this configuration. `AGENTS.md` tells a coding agent to write commits in the Conventional Commits format.
 
 Goal: every commit message follows a fixed format. The pull request title is checked too, because it becomes the commit subject on a squash merge and release note tools read it. A change log tool can then build a release note from the git history, with no manual editing.
 
