@@ -17,7 +17,7 @@ Idempotence: applying this skill twice produces no further changes.
 
 `references/commitlint.config.js` is the canon. Copy it to the project root as `commitlint.config.js` when the file does not exist yet. The canon extends `@commitlint/config-conventional` and turns off two rules that limit line length, so a long commit header or body still passes.
 
-Mark every project-specific change with a `// custom: <reason>` comment, next to the changed line. Do not change the canon file without a mark. This rule helps a future maintainer tell, at a glance, which lines come from the shared base and which lines this project added on purpose.
+Mark every project-specific change with a `// custom: <reason>` comment, next to the changed line. An unmarked deviation from the canon is a finding.
 
 ## The CI job
 

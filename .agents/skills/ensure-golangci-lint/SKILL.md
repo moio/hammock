@@ -21,7 +21,7 @@ This skill wires up linting without mandating any particular runner setup — a 
 
 ## Configuration
 
-Create a minimal v2 config only when none exists. Keep golangci-lint's own defaults: `version: "2"` and the standard linter set. Add `goimports` with the project's module path, read from the first line of `go.mod`, so imports group local code separately. Mark that one line with a `# custom: <reason>` comment, so it is clear that it is project-specific.
+Create a minimal v2 config only when none exists. Keep golangci-lint's own defaults: `version: "2"` and the standard linter set. Add `goimports` with the project's module path, read from the first line of `go.mod`, so imports group local code separately; mark that one line with a `# custom: <reason>` comment.
 
 When a config exists, leave its content alone. Only check that it is v2 and loads. If it is v1 (no `version: "2"` key), run `golangci-lint migrate` and report what the migration changed.
 

@@ -11,7 +11,7 @@ Invariant: the repo has exactly one source of release notes, derived from Conven
 
 The mechanism does not matter: git-cliff is the implementation this skill *offers* when nothing exists, or when what exists is below the bar. Existing setups that meet the bar are left alone, never migrated.
 
-Note: ensuring Conventional Commits, including pull request titles, is `ensure-commitlint`'s job. This skill assumes the project meets that bar, reports it as a finding when it does not, and never sets it up itself.
+Note: commitlint setup itself is `ensure-commitlint`; run its Converge when the repo lacks it. This skill never sets it up — when the bar does not hold, it reports the finding and offers that skill.
 
 Idempotence: applying this skill twice produces no further changes.
 
