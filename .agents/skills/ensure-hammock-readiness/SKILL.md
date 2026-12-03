@@ -23,6 +23,8 @@ A skill that does not apply to the project (a Go skill in a non-Go repo) counts 
 
 Not every skill follows hammock's structure (an invariant plus a read-only Check section) — workflow skills have no Check section at all. Handle the ones that don't by marking the skill 🟡 with a one-line note that it couldn't be checked — never fail the sweep over a foreign skill's structure.
 
+Apply fixes only after the user approves them.
+
 ## Report
 
 State the highest level fully passed, then the next level's skills: one line each with a status emoji and a one-line verdict, findings beneath.

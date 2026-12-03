@@ -38,6 +38,6 @@ Compare the current state to the minimum bar. Then do the smallest action that c
 
 ## Check (read-only)
 
-If the user asks you to verify and not to fix, examine each item of the bar and report one line per item, per the hammock report format — Exists (OK / missing), Run tests (OK / stale / missing), Lint and format (OK / stale / missing / N/A), Development environment (OK / stale / missing / N/A), Generated code (OK / stale / missing / N/A), Write tests (OK / missing), Commit conventions (OK / missing / N/A), Pull request process (OK / missing) — with each line's findings indented beneath it: stale commands listed under Run tests.
+If the user asks you to verify and not to fix, examine each item of the bar and report a verdict line per item (🟢 meets the invariant, 🟡 meets it with caveats or could not be checked, 🔴 drift) — Exists (OK / missing), Run tests (OK / stale / missing), Lint and format (OK / stale / missing / N/A), Development environment (OK / stale / missing / N/A), Generated code (OK / stale / missing / N/A), Write tests (OK / missing), Commit conventions (OK / missing / N/A), Pull request process (OK / missing) — with findings indented beneath the line they belong to: stale commands listed under Run tests.
 
-Report first. Apply fixes only after the user approves them.
+Apply fixes only after the user approves them.

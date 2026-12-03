@@ -52,7 +52,7 @@ When the user wants a report instead of a fix:
 1. Run Detect above.
 2. For each of the four categories, mark it against its required sections.
 
-Report one line per category — bug report, feature request, config.yml, pull request template — with its source (repo / organization fallback / missing) and status (OK / missing sections), per the hammock report format; list the missing sections indented beneath the line they belong to.
+Report a verdict line per category — bug report, feature request, config.yml, pull request template — with its source (repo / organization fallback / missing), its status (OK / missing sections), and an emoji (🟢 meets the invariant, 🟡 meets it with caveats or could not be checked, 🔴 drift); list the missing sections indented beneath the line they belong to.
 
 Apply fixes only after the user approves them.
 

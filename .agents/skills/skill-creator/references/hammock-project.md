@@ -36,4 +36,4 @@ Cross-references always name the sibling skill explicitly; they never point at s
 
 ## Report format
 
-Read-only checks report as a list of verdict lines, never a table. One line per checked item: a status emoji (🟢 meets the invariant, 🟡 meets it with caveats or could not be checked, 🔴 drift) and the one-line verdict; findings indented beneath the line they belong to.
+Read-only checks report as a list of verdict lines, never a table. One line per checked item: a status emoji (🟢 meets the invariant, 🟡 meets it with caveats or could not be checked, 🔴 drift) and the one-line verdict; findings indented beneath the line they belong to. State the emoji legend inline in the skill — never point at this file, a runtime skill must stay self-sufficient. Every `ensure-*` skill's `## Check (read-only)` section ends, as its last line, with: "Apply fixes only after the user approves them." The validator enforces this.

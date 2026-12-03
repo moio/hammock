@@ -90,7 +90,7 @@ Report one line per invariant item, then findings, eg.:
 🟢 live       validator OK, last Renovate PR 2 days ago
 ```
 
-Overall verdict follows the emoji convention: 🔴 if anything is red, else 🟡 for caveats, else 🟢. Apply fixes only after user approval.
+Overall verdict follows the emoji convention: 🔴 if anything is red, else 🟡 for caveats, else 🟢. Apply fixes only after the user approves them.
 
 ## References
 

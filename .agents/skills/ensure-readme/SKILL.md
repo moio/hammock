@@ -43,6 +43,6 @@ Compare the current state to the minimum bar, then apply the minimal action. "Fi
 
 ## Check (read-only)
 
-When the user asks to verify rather than fix, evaluate against each minimum-bar item and report one line per item, per the hammock report format — Exists (OK / missing), What-is paragraph (OK / vague / absent), Install/run (OK / missing / N/A), No dead ends (OK / broken links) — with each line's findings indented beneath it: broken links under No dead ends.
+When the user asks to verify rather than fix, evaluate against each minimum-bar item and report a verdict line per item (🟢 meets the invariant, 🟡 meets it with caveats or could not be checked, 🔴 drift) — Exists (OK / missing), What-is paragraph (OK / vague / absent), Install/run (OK / missing / N/A), No dead ends (OK / broken links) — with findings indented beneath the line they belong to: broken links under No dead ends.
 
-Report first; apply fixes only after approval.
+Apply fixes only after the user approves them.

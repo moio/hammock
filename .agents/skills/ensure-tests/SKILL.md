@@ -77,7 +77,7 @@ Report one line per language (one line for a suite-only repo), then findings:
     - battery 18 min > 15 min (one test hits real network)
 ```
 
-Overall verdict follows the emoji convention: 🔴 if anything is red, else 🟡 for caveats, else 🟢. Apply fixes only after user approval.
+Overall verdict follows the emoji convention: 🔴 if anything is red, else 🟡 for caveats, else 🟢. Apply fixes only after the user approves them.
 
 ## References
 
