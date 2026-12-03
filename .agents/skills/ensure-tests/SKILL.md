@@ -5,7 +5,7 @@ metadata:
   hammock-level: recommended
 ---
 
-# Tests
+# ensure-tests
 
 Invariant: for each main programming language in the repo, a test battery exists in that language's main test framework such that:
 

@@ -5,7 +5,7 @@ metadata:
   hammock-level: essential
 ---
 
-# Hammock readiness
+# ensure-hammock-readiness
 
 Invariant: the project passes every available `ensure-*` readiness skill.
 

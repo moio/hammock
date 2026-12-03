@@ -5,7 +5,7 @@ metadata:
   hammock-level: advanced
 ---
 
-# golangci-lint golden config
+# ensure-golangci-lint-golden-config
 
 Invariant: the repo holds to `ensure-golangci-lint`, **and** all of these.
 

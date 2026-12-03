@@ -6,7 +6,7 @@ metadata:
   hammock-level: recommended
 ---
 
-# Renovate
+# ensure-renovate
 
 Invariant: Renovate is set up to keep every dependency current, updates that pass the test battery merge without a human. Specifically:
 

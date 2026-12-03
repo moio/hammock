@@ -2,10 +2,10 @@
 name: ensure-golangci-lint
 description: Set up or verify golangci-lint in a Go repo. Use when asked to add linting, set up golangci-lint, enforce Go code style, or check those are wired up correctly.
 metadata:
-  hammock-level: recommended
+  hammock-level: advanced
 ---
 
-# golangci-lint
+# ensure-golangci-lint
 
 Invariant: a Go repo (one with a root `go.mod`) has all four of these.
 

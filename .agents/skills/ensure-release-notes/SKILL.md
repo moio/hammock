@@ -5,7 +5,7 @@ metadata:
   hammock-level: recommended
 ---
 
-# Release notes
+# ensure-release-notes
 
 Invariant: the repo has exactly one source of release notes, derived from Conventional Commits and pull request titles, so maintainers do not have to write notes manually (they still may). The next version is derived from them, and notes are grouped (breaking changes, features, bug fixes, maintenance) onto a durable surface: a draft GitHub release, a release pull request updating CHANGELOG.md, or a release created from a tag. One tool owns the process, every `uses:` is pinned to a full commit SHA with a version comment, and permissions are least-privilege. `AGENTS.md` tells agents that release notes are machine-generated; `CONTRIBUTING.md` tells contributors that pull request titles become release notes.
 

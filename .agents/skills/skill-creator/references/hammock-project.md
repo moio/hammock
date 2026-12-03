@@ -20,3 +20,7 @@ Principles for `ensure-*` skills:
 
 - **Avoid special cases.** Prefer a design that works in every context — every org, every merge strategy, every shell. Add a context-specific branch only where no viable general design exists, and report to the user developing the skill why it is unavoidable.
 - **Leave working machinery alone.** When the invariant can be stated at input/output level, check existing setups against that bar, not against the skill's own canon: the references are what the skill offers when nothing exists, not what it demands. Machinery that meets the bar is reported satisfied, never migrated.
+
+## Report format
+
+Read-only checks report as a list of verdict lines, never a table. One line per checked item: a status emoji (🟢 meets the invariant, 🟡 meets it with caveats or could not be checked, 🔴 drift) and the one-line verdict; findings indented beneath the line they belong to.

@@ -5,7 +5,7 @@ metadata:
   hammock-level: essential
 ---
 
-# README
+# ensure-readme
 
 Invariant: the project root has a README that meets the **minimum bar** below. There is no upper limit — longer READMEs are fine. The floor is what this skill enforces.
 
@@ -43,13 +43,6 @@ Compare the current state to the minimum bar, then apply the minimal action. "Fi
 
 ## Check (read-only)
 
-When the user asks to verify rather than fix, evaluate against each minimum-bar item and report:
-
-| Bar item | Status | Note |
-|---|---|---|
-| Exists | OK / missing | |
-| What-is paragraph | OK / vague / absent | |
-| Install/run | OK / missing / N/A | N/A when nothing to install or run |
-| No dead ends | OK / broken links | list them |
+When the user asks to verify rather than fix, evaluate against each minimum-bar item and report one line per item, per the hammock report format — Exists (OK / missing), What-is paragraph (OK / vague / absent), Install/run (OK / missing / N/A), No dead ends (OK / broken links) — with each line's findings indented beneath it: broken links under No dead ends.
 
 Report first; apply fixes only after approval.

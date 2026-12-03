@@ -5,7 +5,7 @@ metadata:
   hammock-level: recommended
 ---
 
-# commitlint
+# ensure-commitlint
 
 Invariant: the repo has a `commitlint.config.js` file that matches `references/commitlint.config.js`. Every change from that base carries a `// custom: <reason>` comment. A CI job checks each commit of a pull request, and the pull request title, against this configuration. `AGENTS.md` tells a coding agent to write commits in the Conventional Commits format.
 
