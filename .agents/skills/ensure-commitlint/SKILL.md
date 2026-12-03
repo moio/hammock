@@ -25,9 +25,7 @@ Add the job from `references/commitlint-job.yml`. The job runs only on a pull re
 
 Placement: when a workflow already runs on every pull request, such as a test or lint workflow, add this job there, as one more job in the same file. Make sure the workflow's `pull_request` trigger includes the `edited` type (`types: [opened, reopened, synchronize, edited]`), so a title fix triggers a new run. When no such workflow exists, create one with a `pull_request` trigger, following the project's existing workflow style for job names and conventions.
 
-Resolve `<SHA>` and `<TAG>` for `actions/checkout` at apply time. Find the latest stable release tag and its commit with `git ls-remote --tags --refs <url>`, or through the GitHub API when git access is not available. Skip a prerelease tag, one with a hyphen such as `v22.0.0-rc1`, when a stable tag already covers it. A bare SHA with no tag comment blocks Renovate from tracking the action, so always add the comment.
-
-Set `COMMITLINT_VERSION` in the job `env:` to the latest stable release of `@commitlint/cli` on the npm registry. Pin `@commitlint/config-conventional` to the same value, because the two packages release together.
+Resolve `<SHA>`, `<TAG>`, and `<VERSION>` at apply time per the action-pinning and version-comment rules in `ensure-renovate`. Pin `@commitlint/config-conventional` to the same value as `COMMITLINT_VERSION`, because the two packages release together.
 
 ## Renovate
 

@@ -31,9 +31,7 @@ Add the job from `references/lint-job.yml`.
 
 Placement: when a workflow already runs the project's unit tests, add this job there, as one more job in the same file. When no such workflow exists, create a new one with `push` and `pull_request` triggers and `permissions: {}` at the workflow level, following the project's existing workflow style for job names and conventions.
 
-Resolve `<SHA>` and `<TAG>` for `actions/checkout`, `actions/setup-go`, and `golangci/golangci-lint-action` at apply time. Find the latest stable release tag and its commit with `git ls-remote --tags --refs <url>`, or through the GitHub API when `git` access is unavailable. Skip prerelease tags, the ones with a hyphen such as `v7.0.0-rc1`, when a stable tag already covers them. A bare SHA with no tag comment blocks Renovate from tracking the action, so always add the comment.
-
-Set `GOLANGCI_LINT_VERSION` in the workflow `env:`. Renovate uses `env:` rather than a bare `with: version:` string because its GitHub Actions preset only tracks `_VERSION` environment variables, not arbitrary `with:` fields.
+Resolve `<SHA>` and `<TAG>` for `actions/checkout`, `actions/setup-go`, and `golangci/golangci-lint-action` at apply time, per the action-pinning rules in `ensure-renovate`. Set `GOLANGCI_LINT_VERSION` in the workflow `env:` — Renovate's GitHub Actions preset only tracks `_VERSION` environment variables, not arbitrary `with:` fields.
 
 ## Renovate
 

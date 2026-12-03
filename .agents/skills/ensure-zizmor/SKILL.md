@@ -15,11 +15,9 @@ Idempotence: applying this skill twice produces no further changes.
 
 ## Canon
 
-`references/zizmor.yml` is the template. It has no pinned commits, because a stored SHA goes stale. At apply time, find the latest release tag and its commit for each action with `git ls-remote --tags --refs <url>`, then pin to the commit with the tag as a comment, for example `# v0.9.2`. Do this for every `uses:` line, including `actions/checkout`.
+`references/zizmor.yml` is the template; it ships with no pins, because a stored SHA goes stale. Pin every `uses:` line, including `actions/checkout`, at apply time per the action-pinning rules in `ensure-renovate`.
 
-Skip prerelease tags (ones with a hyphen, such as `v0.10.0-rc1`) when they sort above the latest stable tag. Pick the highest stable version instead.
-
-Do not pin the zizmor tool itself to a version. The template lets zizmor-action use its own default, so scans stay current.
+Do not pin the zizmor tool itself to a version: the template lets zizmor-action use its own default, so scans stay current.
 
 ## Detect visibility and Advanced Security
 
