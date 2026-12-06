@@ -27,8 +27,6 @@ Placement: when a workflow already runs on every pull request, such as a test or
 
 Resolve `<SHA>`, `<TAG>`, and `<VERSION>` at apply time per the action-pinning and version-comment rules in `ensure-renovate`. Pin `@commitlint/config-conventional` to the same value as `COMMITLINT_VERSION`, because the two packages release together.
 
-After writing the workflow, follow ensure-zizmor's "Local check for workflow-producing skills": run zizmor on it locally, apply safe autofixes, and report what remains. Note that `npm install --no-save` in the template triggers a low-severity (`note`) `zizmor/adhoc-packages` finding; report it as an expected caveat (or suggest ignoring it in `.github/zizmor.yml` if the repo wants zero open alerts).
-
 ## Renovate
 
 Renovate setup itself is `ensure-renovate`; run its Converge when the repo lacks it. Two items of its invariant make the commitlint CI job work with Renovate's commits — this skill adds no Renovate config of its own:
